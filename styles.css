@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
-
+#map {
+    width: 100%;
+    height: 500px;
+    border-radius: 12px;
+    z-index: 1;
+}
 :root{
   --green:#00c853; --yellow:#ffd600; --blue:#123f9a; --dark:#07110d;
   --text:#17201b; --muted:#66736c; --light:#f5f8f6; --white:#fff;
